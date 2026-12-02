@@ -1,0 +1,16 @@
+{
+  "extraKnownMarketplaces": {
+    "designer-skills": {
+      "source": {
+        "source": "github",
+        "repo": "madhu991988/designer-skills"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "design-research@designer-skills": true,
+    "ux-strategy@designer-skills": true,
+    "prototyping-testing@designer-skills": true,
+    "designer-toolkit@designer-skills": true
+  }
+}
